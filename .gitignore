@@ -1,0 +1,4 @@
+.env
+site/public/*
+!site/public/.gitkeep
+!site/public/index.php
